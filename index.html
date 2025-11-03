@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerente BB - Olavo Augusto Andrade Pinto | Peças Automotivas</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #0055a4; /* Azul BB */
+            --secondary-color: #ffcc00; /* Amarelo BB */
+            --accent-color: #d32f2f; /* Vermelho para destaque */
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 85, 164, 0.8), rgba(0, 85, 164, 0.9)), url('https://images.unsplash.com/photo-1603712610494-7ce4b627c58e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .feature-box {
+            padding: 30px 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-primary:hover {
+            background-color: #004080;
+            border-color: #004080;
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .highlight-badge {
+            background-color: var(--secondary-color);
+            color: var(--dark-color);
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            transition: color 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .product-card {
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .cta-section {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .contact-info i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-gear-fill me-2"></i>
+                Gerente BB - Olavo Augusto Andrade Pinto
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produtos">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicos">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light ms-2" href="#atendimento">
+                            <i class="bi bi-headset me-1"></i> Atendimento
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-warning ms-2" href="#gerente">
+                            <i class="bi bi-person-check me-1"></i> Meu Gerente BB
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Peças Automotivas de Qualidade</h1>
+            <p class="lead mb-4">A melhor solução para o seu veículo com atendimento personalizado</p>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <p class="mb-4">Somos especialistas em peças e acessórios para veículos automotores, oferecendo produtos de alta qualidade e um atendimento excepcional.</p>
+                </div>
+            </div>
+            <div class="mt-4">
+                <a href="#produtos" class="btn btn-warning btn-lg me-2">
+                    <i class="bi bi-cart-check me-1"></i> Ver Produtos
+                </a>
+                <a href="#contato" class="btn btn-outline-light btn-lg">
+                    <i class="bi bi-telephone me-1"></i> Fale Conosco
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Empresa -->
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">Sobre Nossa Empresa</h2>
+                    <p class="mb-4">A <strong>Gerente BB - Olavo Augusto Andrade Pinto</strong> é uma empresa estabelecida em Cabo Frio, Rio de Janeiro, desde 2019, especializada no comércio varejista de peças e acessórios novos para veículos automotores.</p>
+                    
+                    <div class="mb-4">
+                        <h5><i class="bi bi-check-circle-fill text-primary me-2"></i> Missão</h5>
+                        <p>Fornecer peças automotivas de qualidade com atendimento personalizado, garantindo a satisfação total de nossos clientes.</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5><i class="bi bi-eye-fill text-primary me-2"></i> Visão</h5>
+                        <p>Ser referência no mercado de peças automotivas na região, reconhecida pela qualidade e confiabilidade.</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5><i class="bi bi-heart-fill text-primary me-2"></i> Valores</h5>
+                        <p>Comprometimento com a qualidade, transparência nas relações e foco na satisfação do cliente.</p>
+                    </div>
+                    
+                    <a href="#contato" class="btn btn-primary">
+                        <i class="bi bi-info-circle me-1"></i> Saiba Mais
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-box bg-light text-center">
+                                <i class="bi bi-award-fill display-4 text-primary mb-3"></i>
+                                <h5>Qualidade Garantida</h5>
+                                <p>Todas as peças com garantia e procedência verificada.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-box bg-light text-center">
+                                <i class="bi bi-truck display-4 text-primary mb-3"></i>
+                                <h5>Entrega Rápida</h5>
+                                <p>Entregamos em toda a região de Cabo Frio.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-box bg-light text-center">
+                                <i class="bi bi-currency-dollar display-4 text-primary mb-3"></i>
+                                <h5>Preços Competitivos</h5>
+                                <p>Melhores preços do mercado com qualidade superior.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="feature-box bg-light text-center">
+                                <i class="bi bi-headset display-4 text-primary mb-3"></i>
+                                <h5>Atendimento Personalizado</h5>
+                                <p>Equipe especializada para melhor atendê-lo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title d-inline-block">Nossos Produtos</h2>
+                <p class="lead">Peças e acessórios de alta qualidade para seu veículo</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1603712610494-7ce4b627c58e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Peças do Motor">
+                        <div class="card-body">
+                            <h5 class="card-title">Peças do Motor</h5>
+                            <p class="card-text">Componentes essenciais para o funcionamento do motor do seu veículo.</p>
+                            <a href="#contato" class="btn btn-primary btn-sm">
+                                <i class="bi bi-cart-plus me-1"></i> Solicitar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1626880762753-4c006b926d8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Sistema de Freio">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema de Freio</h5>
+                            <p class="card-text">Pastilhas, discos e fluidos para garantir sua segurança nas estradas.</p>
+                            <a href="#contato" class="btn btn-primary btn-sm">
+                                <i class="bi bi-cart-plus me-1"></i> Solicitar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Suspensão">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema de Suspensão</h5>
+                            <p class="card-text">Amortecedores, molas e componentes para conforto e estabilidade.</p>
+                            <a href="#contato" class="btn btn-primary btn-sm">
+                                <i class="bi bi-cart-plus me-1"></i> Solicitar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card product-card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1563720223480-1dacc4b5271e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Acessórios">
+                        <div class="card-body">
+                            <h5 class="card-title">Acessórios</h5>
+                            <p class="card-text">Diversos acessórios para personalizar e melhorar seu veículo.</p>
+                            <a href="#contato" class="btn btn-primary btn-sm">
+                                <i class="bi bi-cart-plus me-1"></i> Solicitar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#contato" class="btn btn-primary btn-lg">
+                    <i class="bi bi-list-ul me-1"></i> Ver Todos os Produtos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title d-inline-block">Nossos Serviços</h2>
+                <p class="lead">Além de produtos de qualidade, oferecemos serviços especializados</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="text-center p-4 border rounded h-100">
+                        <i class="bi bi-tools display-4 text-primary mb-3"></i>
+                        <h4>Consultoria Técnica</h4>
+                        <p>Nossa equipe especializada oferece consultoria para identificar as melhores peças para seu veículo.</p>
+                        <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="text-center p-4 border rounded h-100">
+                        <i class="bi bi-truck display-4 text-primary mb-3"></i>
+                        <h4>Entrega Rápida</h4>
+                        <p>Entregamos em toda Cabo Frio e região, garantindo que você receba suas peças rapidamente.</p>
+                        <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="text-center p-4 border rounded h-100">
+                        <i class="bi bi-shield-check display-4 text-primary mb-3"></i>
+                        <h4>Garantia Estendida</h4>
+                        <p>Todas as peças possuem garantia, assegurando qualidade e durabilidade para seu veículo.</p>
+                        <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atendimento -->
+    <section id="atendimento" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">Atendimento Personalizado</h2>
+                    <p class="mb-4">Nossa equipe está pronta para oferecer o melhor atendimento e ajudar você a encontrar as peças ideais para seu veículo.</p>
+                    
+                    <div class="contact-info mb-4">
+                        <p><i class="bi bi-clock"></i> <strong>Horário de Funcionamento:</strong> Segunda a Sexta, 8h às 18h | Sábado, 8h às 12h</p>
+                        <p><i class="bi bi-telephone"></i> <strong>Telefone:</strong> (22) 2620-XXXX</p>
+                        <p><i class="bi bi-whatsapp"></i> <strong>WhatsApp:</strong> (22) 99999-XXXX</p>
+                        <p><i class="bi bi-envelope"></i> <strong>E-mail:</strong> contato@empresaautomotiva.com.br</p>
+                    </div>
+                    
+                    <a href="#contato" class="btn btn-primary me-2">
+                        <i class="bi bi-telephone me-1"></i> Fale Conosco
+                    </a>
+                    <a href="https://wa.me/5522999999999" class="btn btn-success">
+                        <i class="bi bi-whatsapp me-1"></i> WhatsApp
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Atendimento" class="img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gerente BB -->
+    <section id="gerente" class="cta-section text-center">
+        <div class="container">
+            <h2 class="mb-4">Gerente BB - Atendimento Especializado</h2>
+            <p class="lead mb-4">Conte com nosso gerente BB para um atendimento personalizado e soluções financeiras para sua empresa.</p>
+            <a href="#contato" class="btn btn-warning btn-lg">
+                <i class="bi bi-person-check me-1"></i> Falar com o Gerente BB
+            </a>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title d-inline-block">Entre em Contato</h2>
+                <p class="lead">Estamos à disposição para melhor atendê-lo</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="nome" class="form-label">Nome Completo</label>
+                                        <input type="text" class="form-control" id="nome" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="telefone" class="form-label">Telefone</label>
+                                        <input type="tel" class="form-control" id="telefone" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">E-mail</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="assunto" class="form-label">Assunto</label>
+                                    <select class="form-select" id="assunto">
+                                        <option selected>Selecione o assunto</option>
+                                        <option value="orcamento">Solicitar Orçamento</option>
+                                        <option value="duvida">Dúvida sobre Produtos</option>
+                                        <option value="gerente">Falar com Gerente BB</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensagem" class="form-label">Mensagem</label>
+                                    <textarea class="form-control" id="mensagem" rows="5" required></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="bi bi-send me-1"></i> Enviar Mensagem
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">
+                        <i class="bi bi-gear-fill me-2"></i>
+                        Gerente BB - Olavo Augusto Andrade Pinto
+                    </h5>
+                    <p>Especialistas em peças e acessórios para veículos automotores em Cabo Frio, RJ.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">Informações</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i> Cabo Frio, Rio de Janeiro
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i> (22) 2620-XXXX
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i> contato@empresaautomotiva.com.br
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-building me-2"></i> CNPJ: 35.672.745/0001-81
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#sobre" class="text-white text-decoration-none">Sobre Nós</a></li>
+                        <li class="mb-2"><a href="#produtos" class="text-white text-decoration-none">Produtos</a></li>
+                        <li class="mb-2"><a href="#servicos" class="text-white text-decoration-none">Serviços</a></li>
+                        <li class="mb-2"><a href="#contato" class="text-white text-decoration-none">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p>&copy; 2023 Gerente BB - Olavo Augusto Andrade Pinto. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p>Desenvolvido com <i class="bi bi-heart-fill text-danger"></i> para sua empresa</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
